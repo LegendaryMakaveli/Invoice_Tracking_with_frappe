@@ -1,0 +1,21 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.112.1"
+    },
+    "invoice_tracking_app": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "b1fddeffdef0ab2fcce1ac3453e416c1061ec88d",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "0.0.1"
+    }
+}

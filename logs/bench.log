@@ -1,0 +1,41 @@
+2026-06-23 23:09:48,235 DEBUG cd frappe-bench && uv venv env --seed --python python3
+2026-06-23 23:09:52,436 LOG Getting frappe
+2026-06-23 23:09:52,436 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2026-06-23 23:10:04,880 LOG Installing frappe
+2026-06-23 23:10:04,886 DEBUG cd /home/makaveli/Documents/frappe-bench && uv pip install --quiet -e /home/makaveli/Documents/frappe-bench/apps/frappe  --python /home/makaveli/Documents/frappe-bench/env/bin/python
+2026-06-23 23:10:09,321 DEBUG cd /home/makaveli/Documents/frappe-bench/apps/frappe && yarn install --check-files
+2026-06-23 23:10:38,489 DEBUG cd frappe-bench && bench build
+2026-06-23 23:10:39,053 INFO /home/makaveli/.local/bin/bench build
+2026-06-23 23:11:59,343 LOG setting up backups
+2026-06-23 23:11:59,369 LOG backups were set up
+2026-06-23 23:11:59,369 INFO Bench frappe-bench initialized
+2026-06-23 23:12:27,838 INFO /home/makaveli/.local/bin/bench new-site invoicing.localhost
+2026-06-23 23:15:01,739 INFO /home/makaveli/.local/bin/bench new-app invoice_tracking_app
+2026-06-23 23:15:01,754 LOG creating new app invoice_tracking_app
+2026-06-23 23:16:07,310 LOG Installing invoice_tracking_app
+2026-06-23 23:16:07,313 DEBUG cd /home/makaveli/Documents/frappe-bench && uv pip install --quiet -e /home/makaveli/Documents/frappe-bench/apps/invoice_tracking_app  --python /home/makaveli/Documents/frappe-bench/env/bin/python
+2026-06-23 23:16:09,741 DEBUG bench build --app invoice_tracking_app
+2026-06-23 23:16:10,289 INFO /home/makaveli/.local/bin/bench build --app invoice_tracking_app
+2026-06-23 23:16:52,937 INFO /home/makaveli/.local/bin/bench --site invoicing.localhost install-app invoice_app
+2026-06-23 23:17:05,152 INFO /home/makaveli/.local/bin/bench --site invoicing.localhost install-app invoice_tracking_app
+2026-06-23 23:17:21,767 INFO /home/makaveli/.local/bin/bench use invoicing.localhost
+2026-06-23 23:17:33,811 INFO /home/makaveli/.local/bin/bench start
+2026-06-23 23:17:35,048 INFO /home/makaveli/.local/bin/bench socketio
+2026-06-23 23:17:35,075 INFO /home/makaveli/.local/bin/bench worker
+2026-06-23 23:17:35,131 INFO /home/makaveli/.local/bin/bench serve --port 8000
+2026-06-23 23:17:35,172 INFO /home/makaveli/.local/bin/bench watch
+2026-06-23 23:17:35,203 INFO /home/makaveli/.local/bin/bench schedule
+2026-06-23 23:22:41,708 INFO /home/makaveli/.local/bin/bench --site invoicing.localhost set-admin-password Makaveli@1
+2026-06-23 23:22:53,754 INFO /home/makaveli/.local/bin/bench start
+2026-06-23 23:22:55,223 INFO /home/makaveli/.local/bin/bench watch
+2026-06-23 23:22:55,249 INFO /home/makaveli/.local/bin/bench worker
+2026-06-23 23:22:55,290 INFO /home/makaveli/.local/bin/bench socketio
+2026-06-23 23:22:55,336 INFO /home/makaveli/.local/bin/bench schedule
+2026-06-23 23:22:55,386 INFO /home/makaveli/.local/bin/bench serve --port 8000
+2026-06-23 23:43:04,258 INFO /home/makaveli/.local/bin/bench start
+2026-06-23 23:43:06,426 INFO /home/makaveli/.local/bin/bench schedule
+2026-06-23 23:43:06,543 INFO /home/makaveli/.local/bin/bench watch
+2026-06-23 23:43:06,709 INFO /home/makaveli/.local/bin/bench worker
+2026-06-23 23:43:06,742 INFO /home/makaveli/.local/bin/bench socketio
+2026-06-23 23:43:06,834 INFO /home/makaveli/.local/bin/bench serve --port 8000
+2026-06-24 00:00:02,613 INFO /home/makaveli/.local/bin/bench --verbose --site all backup
